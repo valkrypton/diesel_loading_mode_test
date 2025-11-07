@@ -1,0 +1,13 @@
+[package]
+name = "diesel_loading_mode_test"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+diesel = { version = "2.3.3", features = ["postgres", "serde_json","chrono", "uuid"] }
+serde = { version = "1.0.228", features = ["derive"] }
+chrono = { version = "0.4.19", features = ["serde"] }
+serde_json = "1.0.145"
+uuid = { version = "1.1.4", features = ["serde", "v4"] }
+diesel-derive-enum = { version = "2.1.0", features = ["postgres"] }
+dotenvy = "0.15.7"
